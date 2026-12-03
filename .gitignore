@@ -1,0 +1,27 @@
+# Deny by default: only explicitly reviewed source code and documentation.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/02_Python/
+/02_Python/*
+!/02_Python/03_Audit_FCI_Data.py
+!/02_Python/04_Prepare_FCI_Data.py
+!/02_Python/05_Explore_FCI_Data.py
+!/02_Python/06_Check_MySQL_Connection.py
+!/02_Python/07_Build_FCI_MySQL.py
+!/02_Python/08_FCI_SQL_Business_Intelligence.py
+!/02_Python/09_Verify_FCI_Excel.py
+!/02_Python/10_Prepare_FCI_Tableau.py
+!/02_Python/24_Verify_FCI_End_to_End.py
+!/02_Python/verify_source_extracts.py
+!/03_SQL/
+/03_SQL/*
+!/03_SQL/07_warehouse_schema.sql
+!/03_SQL/08_business_views.sql
+!/03_SQL/08_business_queries.sql
+!/07_Documentation/
+/07_Documentation/*
+!/07_Documentation/Architecture.md
+!/07_Documentation/Validation.md
+!/07_Documentation/Data_Access.md
