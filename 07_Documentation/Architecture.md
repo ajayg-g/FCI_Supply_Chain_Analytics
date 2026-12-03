@@ -1,5 +1,9 @@
 # Architecture and KPI design
 
+![Pipeline architecture](../assets/architecture.png)
+
+The model includes four dimensions, nine fact tables and one stocking-norm reference table. The pipeline graphic reflects the complete local project, not just the published subset.
+
 The fact constellation uses shared commodity, geography, period and source dimensions; each fact connects only to applicable dimensions. Individual facts retain their own grain. The 14 SQL views serve Excel and separate Tableau extracts, preventing fact-to-fact duplication.
 
 | Measure | Method | Guardrail |

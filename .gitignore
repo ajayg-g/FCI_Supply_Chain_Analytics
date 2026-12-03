@@ -25,3 +25,18 @@
 !/07_Documentation/Architecture.md
 !/07_Documentation/Validation.md
 !/07_Documentation/Data_Access.md
+
+# Explicitly allow only reviewed presentation assets.
+!/assets/
+/assets/*
+!/assets/architecture.png
+!/assets/architecture.svg
+!/assets/outputs/
+/assets/outputs/*
+!/assets/outputs/01_Executive_Overview.png
+!/assets/outputs/02_Procurement_Sourcing.png
+!/assets/outputs/03_Warehousing_Logistics.png
+!/assets/outputs/04_Inventory_Buffer_Risk.png
+!/assets/outputs/05_Distribution_Economic_Costs.png
+!/assets/outputs/06_Data_Quality_Governance.png
+!/assets/outputs/07_Excel_Executive_Summary.png

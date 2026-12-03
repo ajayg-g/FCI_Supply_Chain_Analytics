@@ -22,3 +22,5 @@ python 02_Python\08_FCI_SQL_Business_Intelligence.py --offline-test
 ```
 
 The two offline commands do not connect to MySQL. Live load, live SQL views, and final reconciliation need appropriate credentials and the actual local deliverables. No secret values are stored in the scripts.
+
+The public gallery contains masked previews derived from the project screenshots; chart marks, reported quantities and detailed interpretations have been withheld. Unmasked outputs are retained locally.
