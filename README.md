@@ -50,49 +50,85 @@ Foodgrain supply chain reporting spans separate sources, reporting periods, comm
 
 ## Dashboard & report gallery
 
-The images below are cropped from the **actual completed Tableau and Excel reports**. Observed values, chart marks and detailed interpretations are masked for this public release; no invented data is substituted. Full unmasked screenshots are retained in the local project pending source redistribution clearance.
+The images below show the **actual completed Tableau and Excel reports**, including the observed quantities, chart marks and management interpretations. They are static screenshots of the local project, cropped where appropriate for readability. No simulated observations or recreated dashboards are used. Sources are credited below; reuse permissions for the underlying publications have not been confirmed.
 
 ### Executive Overview
 
 Executive KPIs, national stock trends and quarterly buffer adequacy.
 
-![Executive Overview — actual layout with values withheld](assets/outputs/01_Executive_Overview.png)
+![Executive Overview](assets/outputs/01_Executive_Overview.png)
 
 ### Procurement & Sourcing
 
 Seasonal procurement, top sourcing states and unreported quantities; season filter targets the trend.
 
-![Procurement & Sourcing — actual layout with values withheld](assets/outputs/02_Procurement_Sourcing.png)
+![Procurement & Sourcing](assets/outputs/02_Procurement_Sourcing.png)
 
 ### Warehousing & Logistics
 
 State capacity, published utilization, movement by commodity and national capacity history.
 
-![Warehousing & Logistics — actual layout with values withheld](assets/outputs/03_Warehousing_Logistics.png)
+![Warehousing & Logistics](assets/outputs/03_Warehousing_Logistics.png)
 
 ### Inventory & Buffer Risk
 
 Monthly opening inventory, stock-to-norm ratios, separate stock snapshots and quarterly surplus; commodity filter targets the monthly trend.
 
-![Inventory & Buffer Risk — actual layout with values withheld](assets/outputs/04_Inventory_Buffer_Risk.png)
+![Inventory & Buffer Risk](assets/outputs/04_Inventory_Buffer_Risk.png)
 
 ### Distribution & Economic Costs
 
 Comparable allocation and offtake charts, signed gaps and published economic unit costs.
 
-![Distribution & Economic Costs — actual layout with values withheld](assets/outputs/05_Distribution_Economic_Costs.png)
+![Distribution & Economic Costs](assets/outputs/05_Distribution_Economic_Costs.png)
 
 ### Data Quality & Governance
 
 Missing quantities, explicit zeros, estimates, partial reporting and policy-threshold checks.
 
-![Data Quality & Governance — actual layout with values withheld](assets/outputs/06_Data_Quality_Governance.png)
+![Data Quality & Governance](assets/outputs/06_Data_Quality_Governance.png)
 
 ### Excel operational intelligence
 
 Executive Summary worksheet with nine KPIs, reporting periods and management interpretation.
 
-![Excel Executive Summary — values withheld](assets/outputs/07_Excel_Executive_Summary.png)
+![Excel Executive Summary](assets/outputs/07_Excel_Executive_Summary.png)
+
+The corrected wheat distribution chart uses a zero baseline to compare the reported allocation and offtake proportionally.
+
+![Excel wheat distribution chart — corrected axis](assets/outputs/08_Excel_Corrected_Chart.png)
+
+### Tableau interaction evidence
+
+The following screenshots demonstrate the tested filter scope and two sampled custom tooltips in Tableau Desktop/Public authoring mode.
+
+<details>
+<summary>Marketing season filter — 2024–25</summary>
+
+![Marketing season filter applied](assets/outputs/09_Season_Filter.png)
+
+</details>
+
+<details>
+<summary>Commodity filter — wheat</summary>
+
+![Wheat commodity filter applied](assets/outputs/10_Commodity_Filter.png)
+
+</details>
+
+<details>
+<summary>Inventory tooltip</summary>
+
+![Inventory tooltip for November 2024](assets/outputs/11_Inventory_Tooltip.png)
+
+</details>
+
+<details>
+<summary>Distribution tooltip</summary>
+
+![Punjab distribution gap tooltip](assets/outputs/12_Distribution_Tooltip.png)
+
+</details>
 
 ## KPI methodology
 
@@ -130,7 +166,7 @@ The cross-platform audit preceded the Excel chart-only edit. Other Excel workshe
 
 ## Reproduction and data access
 
-The public repository is a **code-only portfolio with presentation assets**, not a self-contained runnable data package. Original source extracts, embedded historical values, Excel/Tableau workbooks and intermediate authoring scripts are not distributed. The included scripts expect the original historical input scope. Obtain lawful access to the required inputs and read [Data access and reproduction](07_Documentation/Data_Access.md) before executing them.
+The public repository is a **source-code portfolio with actual output screenshots**, not a self-contained runnable data package. Original source extracts, embedded historical values, Excel/Tableau workbooks and intermediate authoring scripts are not distributed. The included scripts expect the original historical input scope. Obtain lawful access to the required inputs and read [Data access and reproduction](07_Documentation/Data_Access.md) before executing them.
 
 ## Limitations and responsible interpretation
 
@@ -138,7 +174,7 @@ The public repository is a **code-only portfolio with presentation assets**, not
 - Stock snapshots are point-in-time values, not additive flows. National adequacy does not establish regional adequacy.
 - Offtake is not final household delivery; signed allocation gaps do not prove delivery failures. Economic unit cost is not total expenditure.
 - Source transcriptions were checked against published totals; original PDF bytes were not independently verified. No synthetic business observations, operational deployment or realized savings are claimed.
-- Redistribution permission for source-derived outputs remains unresolved. Public previews withhold observed quantities and chart marks. No endorsement by the source organizations is implied.
+- Redistribution permissions for the underlying source publications and derivative outputs have not been confirmed. The gallery shows selected analytical outputs, not the underlying source files or downloadable workbooks. No endorsement by the source organizations is implied.
 
 ## Data sources
 
